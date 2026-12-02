@@ -1,17 +1,17 @@
 {
  "log": {
-  "eseguito": "2026-11-30T20:22:03+00:00",
+  "eseguito": "2026-12-02T04:41:10+00:00",
   "fonti": [
    {
     "fonte": "TED",
     "esito": "ok",
-    "avvisi_letti": 29
+    "avvisi_letti": 31
    },
    {
     "fonte": "News Salumifici & Settore",
     "esito": "ok",
-    "avvisi_letti": 173,
-    "classificate": 2
+    "avvisi_letti": 129,
+    "classificate": 1
    },
    {
     "fonte": "Reddit & Community",
@@ -20,43 +20,21 @@
     "classificate": 0
    }
   ],
-  "gia_visti_filtrati": 18,
+  "gia_visti_filtrati": 19,
   "ai": {
    "attiva": true,
    "modello": "gemini-3.5-flash-lite",
    "analizzati": 6,
    "riclassificati": 6,
-   "scartati": 5,
+   "scartati": 6,
    "errori_batch": 0
   },
-  "classificate_nuove": 1,
+  "classificate_nuove": 0,
   "telegram": {
    "attiva": true,
-   "inviati": 1,
-   "ok": true
+   "inviati": 0,
+   "motivo": "Nessun nuovo lead sopra soglia oggi"
   }
  },
- "opportunita": [
-  {
-   "id": "781699-2026",
-   "titolo": "Italia – Servizi di pulizia di alloggi, edifici e finestre – PROT. 7170/27-10-26 - PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 31 MARZO 2023, N. 36 - AFFIDAMENTO DEL SERVIZIO DI PULIZIA, IGIENIZZAZIONE E SANIFICAZIONE DELLE SEDI CONSORTILI – SUDDIVISO IN N. 3 LOTTI",
-   "ente": "CONSORZIO DI BONIFICA GARDA CHIESE",
-   "citta": "Mantova",
-   "area": "Lombardia",
-   "segmento": "Ente / Consorzio / Gara",
-   "canale": "ted",
-   "pubblicazione": "2026-11-10",
-   "scadenza": "2026-12-14",
-   "stato": "aperta",
-   "tipo": "Bando di gara",
-   "servizio": "Sanificazione & Igiene",
-   "altri": [],
-   "punteggio": 70,
-   "motivo": "AI · Gara per pulizia e sanificazione sedi in Lombardia (Consorzio di Bonifica Garda Chiese). Buon fit per il perimetro lombardo.",
-   "estratto": "PROT. 7170/27-10-26 - PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 31 MARZO 2023, N. 36 - AFFIDAMENTO DEL SERVIZIO DI PULIZIA, IGIENIZZAZIONE E SANIFICAZIONE DELLE SEDI CONSORTILI – SUDDIVISO IN N. 3 LOTTI (lotto 1) PROT. 7170/27-10-26 - PROCEDURA APERTA AI SENSI DELL'ART. 71 DEL D.LGS. 31 MARZO 2023, N. 36 - AFFIDAMENTO DEL SERVIZIO DI PULIZIA, IGIENIZZAZIONE E SANIFICAZIONE DELLE SEDI CONSO",
-   "valore": "129213.68 68085.63 26864.80",
-   "url": "https://ted.europa.eu/it/notice/-/detail/781699-2026",
-   "fonte": "TED – appalti pubblici UE"
-  }
- ]
+ "opportunita": []
 }
