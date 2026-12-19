@@ -1,17 +1,17 @@
 {
  "log": {
-  "eseguito": "2026-12-18T14:01:13+00:00",
+  "eseguito": "2026-12-19T13:23:11+00:00",
   "fonti": [
    {
     "fonte": "TED",
     "esito": "ok",
-    "avvisi_letti": 35
+    "avvisi_letti": 34
    },
    {
     "fonte": "News Salumifici & Settore",
     "esito": "ok",
-    "avvisi_letti": 82,
-    "classificate": 1
+    "avvisi_letti": 138,
+    "classificate": 0
    },
    {
     "fonte": "Reddit & Community",
@@ -24,41 +24,17 @@
   "ai": {
    "attiva": true,
    "modello": "gemini-3.5-flash-lite",
-   "analizzati": 1,
+   "analizzati": 0,
    "riclassificati": 0,
    "scartati": 0,
-   "errori_batch": 1
+   "errori_batch": 0
   },
-  "classificate_nuove": 1,
+  "classificate_nuove": 0,
   "telegram": {
    "attiva": true,
    "inviati": 0,
    "motivo": "Nessun nuovo lead sopra soglia oggi"
   }
  },
- "opportunita": [
-  {
-   "id": "883926-2026",
-   "titolo": "Italia – Servizi di pulizia e disinfestazione – PROCEDURA APERTA PER AFFIDAMENTO SERVIZIO INTERVENTI DI CONTRASTO ALLA ZANZARA, DISINFESTAZIONE CONTRO ALTRI INFESTANTI, CONTENIMENTO, CONTROLLO ED EVENTUALE SMALTIMENTO DI ALTRI ANIMALI SINANTROPI NE",
-   "ente": "UNIONE DELLA ROMAGNA FAENTINA",
-   "citta": "Faenza",
-   "area": "Altra area Italia",
-   "segmento": "Ente / Consorzio / Gara",
-   "canale": "ted",
-   "pubblicazione": "2026-12-18",
-   "scadenza": "2027-02-01",
-   "stato": "aperta",
-   "tipo": "Bando di gara",
-   "servizio": "HACCP & GDO / Industria Alimentare",
-   "altri": [
-    "Disinfestazione & Derattizzazione"
-   ],
-   "punteggio": 45,
-   "motivo": "CPV 90900000",
-   "estratto": "SERVIZIO PER INTERVENTI DI CONTRASTO ALLA ZANZARA, DISINFESTAZIONE CONTRO ALTRI INFESTANTI, CONTENIMENTO, CONTROLLO ED EVENTUALE SMALTIMENTO DI ALTRI ANIMALI SINANTROPI NEL TERRITORIO DEI COMUNI DELL'UNIONE DELLA ROMAGNA FAENTINA",
-   "valore": "1056230.23",
-   "url": "https://ted.europa.eu/it/notice/-/detail/883926-2026",
-   "fonte": "TED – appalti pubblici UE"
-  }
- ]
+ "opportunita": []
 }
