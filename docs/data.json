@@ -1,16 +1,16 @@
 {
  "log": {
-  "eseguito": "2026-12-19T13:23:11+00:00",
+  "eseguito": "2026-12-20T13:31:38+00:00",
   "fonti": [
    {
     "fonte": "TED",
     "esito": "ok",
-    "avvisi_letti": 34
+    "avvisi_letti": 33
    },
    {
     "fonte": "News Salumifici & Settore",
     "esito": "ok",
-    "avvisi_letti": 138,
+    "avvisi_letti": 87,
     "classificate": 0
    },
    {
@@ -20,7 +20,7 @@
     "classificate": 0
    }
   ],
-  "gia_visti_filtrati": 29,
+  "gia_visti_filtrati": 28,
   "ai": {
    "attiva": true,
    "modello": "gemini-3.5-flash-lite",
