@@ -1,11 +1,11 @@
 {
  "log": {
-  "eseguito": "2026-12-21T16:57:10+00:00",
+  "eseguito": "2026-12-22T15:06:19+00:00",
   "fonti": [
    {
     "fonte": "TED",
     "esito": "ok",
-    "avvisi_letti": 34
+    "avvisi_letti": 36
    },
    {
     "fonte": "News Salumifici & Settore",
@@ -20,69 +20,21 @@
     "classificate": 0
    }
   ],
-  "gia_visti_filtrati": 28,
+  "gia_visti_filtrati": 30,
   "ai": {
    "attiva": true,
    "modello": "gemini-3.5-flash-lite",
-   "analizzati": 2,
-   "riclassificati": 0,
-   "scartati": 0,
-   "errori_batch": 1
+   "analizzati": 1,
+   "riclassificati": 1,
+   "scartati": 1,
+   "errori_batch": 0
   },
-  "classificate_nuove": 2,
+  "classificate_nuove": 0,
   "telegram": {
    "attiva": true,
-   "inviati": 2,
-   "ok": true
+   "inviati": 0,
+   "motivo": "Nessun nuovo lead sopra soglia oggi"
   }
  },
- "opportunita": [
-  {
-   "id": "889405-2026",
-   "titolo": "Italia – Servizi di pulizia e disinfestazione – ARIA_2026_025 – Gara monolotto a procedura apertura, ai sensi dell’art. 71 del D.lgs. n. 36/2023, per l’affidamento del servizio di pulizia immobili per Enti non sanitari",
-   "ente": "Azienda Regionale per l'Innovazione e gli Acquisti S.p.A.",
-   "citta": "MILANO",
-   "area": "Lombardia",
-   "segmento": "Ente / Consorzio / Gara",
-   "canale": "ted",
-   "pubblicazione": "2026-12-21",
-   "scadenza": "2027-02-22",
-   "stato": "aperta",
-   "tipo": "Bando di gara",
-   "servizio": "Sanificazione & Igiene",
-   "altri": [
-    "HACCP & GDO / Industria Alimentare",
-    "Disinfestazione & Derattizzazione"
-   ],
-   "punteggio": 60,
-   "motivo": "CPV 90910000",
-   "estratto": "Servizio di pulizia immobili in favore degli Enti del Sistema Regionale di cui all’Allegato A1, sezione I e sezione II ad esclusione degli Enti Sanitari della Legge Regionale n. 30/2006 e s.m.i. ed in favore di Principia Spa.",
-   "valore": "7615993.83",
-   "url": "https://ted.europa.eu/it/notice/-/detail/889405-2026",
-   "fonte": "TED – appalti pubblici UE"
-  },
-  {
-   "id": "885590-2026",
-   "titolo": "Italia – Servizi di pulizia di alloggi, edifici e finestre – PROCEDURA APERTA PER L'APPALTO DEL SERVIZIO DI PULIZIA E SANIFICAZIONE DEGLI IMMOBILI ADIBITI A SEDI VARIE DELLA CITTA' METROPOLITANA DI VENEZIA, DEL FACCHINAGGIO E DEL SERVIZIO DI DERATTIZZAZIONE",
-   "ente": "Città Metropolitana di Venezia",
-   "citta": "VENEZIA (VE)",
-   "area": "Altra area Italia",
-   "segmento": "Ente / Consorzio / Gara",
-   "canale": "ted",
-   "pubblicazione": "2026-12-21",
-   "scadenza": "2027-01-22",
-   "stato": "aperta",
-   "tipo": "Bando di gara",
-   "servizio": "Sanificazione & Igiene",
-   "altri": [
-    "Disinfestazione & Derattizzazione"
-   ],
-   "punteggio": 80,
-   "motivo": "CPV 90911000; parole: sanificazione",
-   "estratto": "PROCEDURA APERTA PER L'APPALTO DEL SERVIZIO DI PULIZIA E SANIFICAZIONE DEGLI IMMOBILI ADIBITI A SEDI VARIE DELLA CITTA' METROPOLITANA DI VENEZIA, DEL FACCHINAGGIO E DEL SERVIZIO DI DERATTIZZAZIONE",
-   "valore": "1461332.72",
-   "url": "https://ted.europa.eu/it/notice/-/detail/885590-2026",
-   "fonte": "TED – appalti pubblici UE"
-  }
- ]
+ "opportunita": []
 }
