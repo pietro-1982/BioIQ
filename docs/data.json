@@ -1,17 +1,17 @@
 {
  "log": {
-  "eseguito": "2026-12-22T15:06:19+00:00",
+  "eseguito": "2026-12-23T14:58:25+00:00",
   "fonti": [
    {
     "fonte": "TED",
     "esito": "ok",
-    "avvisi_letti": 36
+    "avvisi_letti": 38
    },
    {
     "fonte": "News Salumifici & Settore",
     "esito": "ok",
     "avvisi_letti": 143,
-    "classificate": 0
+    "classificate": 1
    },
    {
     "fonte": "Reddit & Community",
@@ -24,9 +24,9 @@
   "ai": {
    "attiva": true,
    "modello": "gemini-3.5-flash-lite",
-   "analizzati": 1,
-   "riclassificati": 1,
-   "scartati": 1,
+   "analizzati": 3,
+   "riclassificati": 3,
+   "scartati": 3,
    "errori_batch": 0
   },
   "classificate_nuove": 0,
