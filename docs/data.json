@@ -1,6 +1,6 @@
 {
  "log": {
-  "eseguito": "2026-12-24T14:55:37+00:00",
+  "eseguito": "2026-12-25T14:53:19+00:00",
   "fonti": [
    {
     "fonte": "TED",
@@ -10,7 +10,7 @@
    {
     "fonte": "News Salumifici & Settore",
     "esito": "ok",
-    "avvisi_letti": 141,
+    "avvisi_letti": 140,
     "classificate": 1
    },
    {
@@ -20,43 +20,21 @@
     "classificate": 0
    }
   ],
-  "gia_visti_filtrati": 28,
+  "gia_visti_filtrati": 29,
   "ai": {
    "attiva": true,
    "modello": "gemini-3.5-flash-lite",
-   "analizzati": 4,
-   "riclassificati": 4,
+   "analizzati": 3,
+   "riclassificati": 3,
    "scartati": 3,
    "errori_batch": 0
   },
-  "classificate_nuove": 1,
+  "classificate_nuove": 0,
   "telegram": {
    "attiva": true,
-   "inviati": 1,
-   "ok": true
+   "inviati": 0,
+   "motivo": "Nessun nuovo lead sopra soglia oggi"
   }
  },
- "opportunita": [
-  {
-   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamRRZlB6X0wxT1czOWVrOFNSdXpjLUlUMF9NdFl4Q21HR2dHc01YTU45cGI5c3Z0WUN2SWNpa0tsdDhDT2xMOFBVeDQtRmtWb2h3WDlGdmtNYzJZbmxybk5LUUpZaVpydmNkWU5tMzZ3Y09HRTBieWhYQUl3dWhUQXllcE91MEZfMElJNw?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamRRZlB6X0wxT1czOWVrOFNSdXpjLUlUMF9NdFl4Q21HR2dHc01YTU45cGI5c3Z0WUN2SWNpa0tsdDhDT2xMOFBVeDQtRmtWb2h3WDlGdmtNYzJZbmxybk5LUUpZaVpydmNkWU5tMzZ3Y09HRTBieWhYQUl3dWhUQXllcE91MEZfMElJNw?oc=5",
-   "titolo": "Felino, infortunio sul lavoro in un prosciuttificio - Zerosette free press",
-   "ente": "Zerosette free press",
-   "fonte": "News · Zerosette free press",
-   "canale": "online",
-   "area": "Distretto Salumi / Prosciutti",
-   "citta": "Distretto Salumi / Prosciutti",
-   "segmento": "Salumificio / Centro Stagionatura",
-   "servizio": "Stagionatura Prosciutti & Salumifici (Zero Residui)",
-   "altri": [],
-   "punteggio": 85,
-   "motivo": "AI · Notizia da un prosciuttificio a Felino (Parma). Target primario assoluto per il nostro trattamento acari/insetti senza residui.",
-   "estratto": "Felino, infortunio sul lavoro in un prosciuttificio Zerosette free press",
-   "valore": "",
-   "tipo": "Notizia / Segnale aziendale",
-   "stato": "aperta",
-   "pubblicazione": "2026-12-22",
-   "scadenza": null
-  }
- ]
+ "opportunita": []
 }
